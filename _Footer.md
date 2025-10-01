@@ -7,5 +7,5 @@ One Mace's Treasure: A game coming to iOS and PC, demo potentially releases this
 
 <img width="480" height="202" alt="Screenshot 2025-10-01 at 10 15 09 AM" src="https://github.com/user-attachments/assets/325f22d8-e76e-4819-82af-50356e665ca0" />
 
-DANTONBLAST: DANTONBLAST is a game where you have to rebuild everything in a matter of seconds
+DANTONBLAST: DANTONBLAST is a game where you have to rebuild everything in a matter of seconds release date; Soon after One Mace's Treasure Demo
 
