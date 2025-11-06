@@ -1,6 +1,6 @@
 Upcoming Games: 
 
-One Mace's Treasure: A game coming to iOS and PC, demo potentially releases this month.
+One Mace's Treasure: A game coming to iOS and PC, preview potentially releases on November (status: pending for approval)
 <img width="100" height="100" alt="pixil-frame-0 (55)" src="https://github.com/user-attachments/assets/094e1337-a47e-4600-8359-acc030fcf4d8" />   
 
 
